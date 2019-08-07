@@ -8,3 +8,6 @@ QML, Python, CI config and releases
 
 https://github.com/telegramdesktop/tdesktop
 Full c++ but has very nice UI.
+
+https://github.com/Swordfish90/cool-retro-term
+A lot of QML
